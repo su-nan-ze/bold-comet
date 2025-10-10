@@ -1,5 +1,5 @@
 ---
-title: Recent & Upcoming Events
+title: seminar
 
 # Listing view
 view: compact
